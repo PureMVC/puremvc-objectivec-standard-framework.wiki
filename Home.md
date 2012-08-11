@@ -7,7 +7,7 @@ PureMVC is a lightweight framework for creating applications based upon the clas
 * [Demo: J2ME Login](https://github.com/PureMVC/puremvc-java-demo-j2me-login/wiki)
 
 ## Status
-Production - [Version 1.1](https://github.com/PureMVC/puremvc-java-standard-framework/blob/master/version.txt)
+Production - [Version 1.1](https://github.com/PureMVC/puremvc-objectivec-standard-framework/blob/master/version.txt)
 
 ## Platforms / Technologies
-* [Java](http://en.wikipedia.org/wiki/Java_(programming_language\))
+* [Objective C](http://en.wikipedia.org/wiki/Objective_c)
