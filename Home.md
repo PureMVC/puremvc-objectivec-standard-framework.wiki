@@ -7,7 +7,7 @@ PureMVC is a lightweight framework for creating applications based upon the clas
 * [Overview Presentation](http://puremvc.tv/#P100)
 
 ## Demos
-* [Demo: Employee Admin](https://github.com/PureMVC/puremvc-objectivec-demo-uikit-employeeadmin/wiki)
+* [Employee Admin](https://github.com/PureMVC/puremvc-objectivec-demo-uikit-employeeadmin/wiki)
 
 ## Status
 Production - [Version 1.1](https://github.com/PureMVC/puremvc-objectivec-standard-framework/blob/master/version.txt)
